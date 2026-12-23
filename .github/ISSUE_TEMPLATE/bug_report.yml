@@ -1,0 +1,70 @@
+name: Bug Report / 问题反馈
+description: Report a reproducible bug, compatibility issue, or UI defect in DarkReef Browser.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Privacy Notice / 隐私提醒:** Never paste activation codes (`DRK-...`), master passphrases, proxy passwords, or recovery phrases into public issues.
+        > 请勿在公开 Issue 中粘贴任何激活码、加密主口令、代理账号密码或恢复口令。
+
+  - type: input
+    id: version
+    attributes:
+      label: DarkReef & Engine Version / 软件与内核版本
+      description: Found in Settings or the top-right status menu.
+      placeholder: "e.g. DarkReef 1.x"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System / 操作系统
+      options:
+        - Windows 11 (x64)
+        - Windows 10 (x64)
+        - Windows Server (x64)
+        - Other (specify below)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Feature Area / 问题所属模块
+      options:
+        - Browser Profile & Fingerprint Isolation (浏览器环境与指纹隔离)
+        - Titlebar Assistant & 2FA QR Scan (浏览器小机器人与 2FA 扫码)
+        - Passkeys / WebAuthn (环境独立通行密钥 Passkey)
+        - Account Vault & Excel Batch Import/Export (账号密库与 Excel 批量管理)
+        - Local Encrypted Storage & Offline Backups (本地加密存储与离线备份)
+        - Self-Hosted Cloud / NAS Sync — S3 / R2 / WebDAV (自有云盘与 NAS 远端保存)
+        - Dual-Channel Remote Access — Host & Companion (主力机与随身本远程双通道)
+        - Multi-Window Sync (多窗口跨屏同步)
+        - Proxy & Network Routing (代理与网络连接)
+        - Local REST API & MCP Automation (本地 API 与 MCP 自动化)
+        - Installer, Updater & Localization (安装升级与多语言界面)
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce / 复现步骤
+      description: Clear, minimal steps to trigger the issue.
+      placeholder: |
+        1. Open DarkReef Browser and navigate to...
+        2. Configure...
+        3. Click...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. Actual Behavior / 预期表现与实际现象
+      description: What did you expect to happen, and what happened instead? (Include any non-sensitive error message or screenshot.)
+    validations:
+      required: true

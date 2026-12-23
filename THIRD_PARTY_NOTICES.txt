@@ -1,0 +1,36 @@
+DarkReef Third-Party Open Source & Trademark Notices
+====================================================
+
+1. Embedded Browser Engine
+The browser engine distributed with DarkReef is built upon the Chromium open-source
+project under BSD, LGPL, and respective component licenses. You can inspect the complete
+list of open-source components and full license texts at any time by navigating to:
+    chrome://credits
+inside any DarkReef browser profile window.
+
+2. Desktop Shell & Core Libraries
+The DarkReef desktop shell, local proxy router, encrypted vault, profile manager, and
+migration utilities incorporate third-party open-source libraries distributed under
+MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, ISC, CDLA-Permissive-2.0, and MPL-2.0
+licenses, including:
+  - ring (Brian Smith et al.) — ISC and BoringSSL / OpenSSL composite licenses.
+  - webpki-roots — Community Data License Agreement - Permissive - Version 2.0
+    (CDLA-Permissive-2.0).
+  - Remix Icon (Remix Design) — Apache-2.0 License.
+
+3. Typography
+Interface typefaces (Inter, JetBrains Mono, and Noto Sans SC) are used under the SIL
+Open Font License 1.1 (OFL-1.1).
+
+4. User-Space Mesh Helper (tsnet)
+When cross-device direct mesh connectivity is enabled by the user, the on-demand helper
+component is built upon the Go standard library (BSD-3-Clause) and the Tailscale open-source
+SDK (`tailscale.com`, BSD-3-Clause) along with its linked Go module dependencies. Full
+copyright notices and complete license texts for all linked Go modules are extracted at
+runtime to `bin/THIRD_PARTY_NOTICES.txt` inside the application directory.
+
+5. Trademarks
+All third-party browser names, operating systems, hardware brands, extension names, and
+protocol trademarks referenced for local migration compatibility or API interoperability
+remain the property of their respective owners. DarkReef is an independent product and is
+not affiliated with or endorsed by those trademark holders.

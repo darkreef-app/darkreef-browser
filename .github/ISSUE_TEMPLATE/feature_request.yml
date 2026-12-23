@@ -1,0 +1,35 @@
+name: Feature Request / 功能建议
+description: Propose a workflow improvement, storage integration, or automation capability.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Area / 功能方向
+      options:
+        - Browser Engine & Fingerprint Isolation (内核与防关联指纹)
+        - Titlebar Assistant, Passkeys & Account Vault (小机器人、通行密钥与账号密库)
+        - Local Encryption, Backups & Cloud/NAS Sync (本地加密、备份与自有云盘/NAS)
+        - Dual-Channel Remote Access (主力机与随身本远程协同)
+        - Multi-Window Sync & Batch Operations (多窗口同步与批量效率)
+        - Local REST API & MCP Automation (本地 API 与 MCP 自动化)
+        - Cross-Platform Support (跨平台支持需求)
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Use Case & Pain Point / 真实使用场景与痛点
+      description: What daily workflow friction are you trying to solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Behavior / 期望的交互或能力
+      description: How should this work cleanly without adding UI clutter or vendor cloud dependency?
+    validations:
+      required: true

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: User Guides & Tutorials (English / 简体中文)
+    url: https://github.com/darkreef-app/darkreef-browser/tree/main/docs
+    about: Step-by-step guides for the built-in titlebar assistant, Passkeys, Account Vault, local encryption, S3/NAS sync, and dual-channel remote access.
+  - name: Official Website & Downloads
+    url: https://darkreef.app/download.html
+    about: Download the latest signed DarkReef Browser release and view official plan capacities.
+  - name: Private Security Vulnerability Report
+    url: mailto:security@darkreef.app
+    about: Report security or fingerprint isolation vulnerabilities privately (do not open a public issue for security flaws).
