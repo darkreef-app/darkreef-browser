@@ -121,7 +121,7 @@ DarkReef Browser offers three clear plans with no account registration required.
 | **Unlimited Local REST API & 7-Client MCP** | — | — | ✓ |
 
 - **No Lock-In & 7-Day Emergency Grace:** The top bar displays a gentle reminder `≤ 3 days` before a time-limited plan expires, and each bound device includes **one 1-click 7-day emergency grace** (strictly inheriting your original paid plan and capacity; reinstalling inherits used status, while activating a new license starts a new cycle). After expiry, choose **5 permanent free profiles** while remaining profiles stay safely hibernated locally—never locked or deleted.
-- **Permanent Buyout & Optional Update Renewal:** Permanent buyout plans include **1 year** of shell and engine updates. If you choose not to renew after Year 1, your installed version and all purchased features continue working permanently with no nagging or lock-in (critical security patches remain free to install). Optional 1-year update renewals are available anytime at **50% of the annual price**.
+- **Permanent Buyout & Free Security Patches:** Permanent buyout plans include **1 year** of shell and engine updates. If you choose not to renew after Year 1, your installed version and all purchased features continue working permanently with no nagging or lock-in, and **official security patch releases remain free to install**. Optional 1-year update renewals for regular feature and major engine upgrades are available anytime at **50% of the annual price**.
 
 ---
 
@@ -137,6 +137,9 @@ DarkReef Browser offers three clear plans with no account registration required.
 
 **Is DarkReef Browser free, and do I need to register an account?**  
 DarkReef includes a permanent Free plan (1 PC, 5 profiles, up to 3 concurrent windows) with zero account registration and one 7-day `Pro` trial per machine. Paid `Solo` and `Pro` plans are available in `50 / 100 / 200 / 300 / 500` tiers (+5 free profiles stacked). See [darkreef.app/pricing](https://darkreef.app/pricing).
+
+**What if a critical security vulnerability is fixed after my 1-year Lifetime update window ends?**  
+**Older Lifetime versions still receive official security patch releases for free.** Optional renewals only apply to regular feature releases and major engine upgrades; whenever DarkReef publishes a release designated as a security patch, expired Lifetime licenses can still download and install it directly via **DR Menu → Check Updates** at no extra cost. If **Official announcements** remains enabled under **Settings → Local Settings** (on by default, zero identity data sent), you will also see a quiet top-bar notice when an important security patch is published.
 
 **Where are my cookies, extensions, 2FA secrets, and Passkeys stored?**  
 On your local disk. DarkReef runs no vendor profile cloud. If you enable remote backup or laptop sync, all data is encrypted locally with your master passphrase before being sent directly to your own S3 / R2 bucket, WebDAV / NAS, or Tailscale peer.

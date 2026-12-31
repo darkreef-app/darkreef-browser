@@ -22,6 +22,8 @@ DarkReef Browser is a local-first desktop application. Browser profiles, cookies
 | :--- | :--- | :--- |
 | Latest stable release | Windows 10 / 11 (x64) | Yes |
 
+> **Lifetime Buyout Security Patches:** Whenever DarkReef publishes a release designated as a security patch, Lifetime buyout installations whose 1-year update window has expired remain eligible to download and install that security patch at no extra charge via **DR Menu → Check Updates**.
+
 ---
 
 ## 3. Vulnerability Disclosure
