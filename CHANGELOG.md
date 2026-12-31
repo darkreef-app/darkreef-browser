@@ -2,22 +2,23 @@
 
 All notable public releases of DarkReef Browser are documented in this file.
 
-## [1.0.0] — 2026-12-23
+## [1.0.3] — 2026-12-31
 
 Initial public release for Windows 10 / 11 (x64).
 
 ### Highlights
-- **Native Custom Chromium Engine:** Source-level C++ fingerprint synthesis across GPU/WebGL/WebGPU, audio, font metrics, Client Hints, WebRTC proxy binding, and outbound IP timezone/locale alignment.
-- **Built-in Titlebar Assistant & Screen-Level 2FA:** Native browser toolbar assistant (zero web-page DOM script injection) with one-click credential autofill, custom grouped submenus, and viewport 2FA QR code scanning.
-- **Per-Profile Isolated Passkeys (WebAuthn):** Kernel-isolated website and extension Passkeys stored directly inside each profile's encrypted vault without invoking host OS Windows Hello, supporting multi-window sync confirmation and encrypted cross-device portability.
-- **Local Account Vault & Excel Batch Workflow:** 1:1 profile-bound vault for credentials, offline TOTP codes, custom columns, native `.xlsx` batch export/import, and passphrase-sealed offline backups.
-- **Local Encrypted Storage, Snapshots, Full Export & Encrypted Capsules:** Optional master-passphrase sealing on window close with automatic local plaintext shredding, scheduled encrypted snapshots with point-in-time rollback, self-contained `.drfull` full library export, single-profile `.drcap` Encrypted Capsules (isolated password, default proxy stripping, Free-tier importable), and zero-plaintext sync to user-owned Cloudflare R2 / S3 buckets or WebDAV / Synology / QNAP NAS.
-- **Dual-Channel Remote Access (Host + Companion Laptop):** Built-in one-click browser-authenticated Tailscale direct connection (no external client or virtual network adapter required) alongside self-hosted cloud/NAS access, supporting both persistent sync and zero-trace ephemeral travel mode.
-- **Multi-Window Cross-DPI Sync & Local Automation:** Coordinate-normalized mouse, wheel, keyboard, and paste synchronization across mixed-DPI monitors, plus a loopback-bound (`127.0.0.1`) 3-tier REST API and MCP interface.
+- **Local-First & Zero Registration:** Runs directly on your disk with no vendor account or cloud profile storage. Profiles, cookies, extensions, 2FA secrets, and Passkeys stay strictly local.
+- **Native Custom Chromium 157 Engine:** Source-level browser fingerprint isolation across WebGL/WebGPU, audio, fonts, Client Hints, WebRTC proxy binding, and IP-matched timezone and locale.
+- **Titlebar Assistant, 2FA QR Scanner & Per-Profile Passkeys:** Built-in browser toolbar autofill (no webpage script injection), viewport 2FA QR scanning, and isolated per-profile Passkeys (WebAuthn) without tying credentials to host Windows Hello.
+- **Local Encrypted Vault, Snapshots & Portable Backups:** Optional master-password encryption on window close, scheduled snapshots, `.drfull` full library backup, `.drcap` single-profile encrypted capsules, and self-hosted sync via your own S3, Cloudflare R2, WebDAV, NAS, or built-in P2P remote access.
+- **Multi-Window Sync, Live Matrix & Background Silent Mode:** Cross-DPI multi-window synchronization, live multi-window preview, silent background window control with global hotkeys (`Ctrl+Alt+W` / `Ctrl+Alt+Q`), and optional BYOK AI replies.
+- **Local REST API & 7 AI Clients (MCP):** One-click setup for Antigravity, Cursor, Claude Desktop, Claude Code, OpenAI Codex, DeepSeek, and Hermes, plus portable bilingual skill-pack export, web media download, and redacted API capture.
+- **Clear Plans & Zero Behavioral Telemetry:** Free (5 profiles), Solo, and Pro tiers with optional 7-day full-feature trial; zero behavioral telemetry, with optional signed official announcements that can be turned off anytime in Local Settings for strict zero-byte background traffic.
 
 ### Official Release Checksums (SHA-256)
 
 | Artifact | Size | SHA-256 |
 | :--- | :--- | :--- |
-| `DarkReef-1.0.0-win-x64.exe` | `46.4 MB` (`48,677,888` B) | `B3825FCE8E61831643D092F8C079AFFF755AA3C277655F80D014994DE0FD607E` |
-| `dr_157-157.0.8103.81.drkpkg` | `201.7 MB` | `68377DCD35A4FBA739348ACCEAF824592FA545EBB18087AE84BDDFFB2F705A74` |
+| `DarkReef-Setup-1.0.3.exe` | `54.83 MB` (`57,497,088` B) | `944D5A9127393C8F951CAB8FB5DCE5E338994CCC97AA50E07AD49CF58E1DC545` |
+| `DarkReef-1.0.3-win-x64.exe` | `54.83 MB` (`57,497,088` B) | `944D5A9127393C8F951CAB8FB5DCE5E338994CCC97AA50E07AD49CF58E1DC545` |
+| `dr_157-157.0.8103.81.drkpkg` *(auto-downloaded by client or [offline mirror](https://dl.darkreef.app/kernels.html))* | `202.13 MB` (`211,945,804` B) | `F86B0467AAEF14395FB244D43FED5E86D25AC60C38EBAB920B92A9AC4C992570` |
