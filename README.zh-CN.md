@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/logo.png" alt="DarkReef Browser" width="76" height="76" />
   <h1>DarkReef Browser</h1>
-  <p><strong>免注册、纯本地加密的防关联多开指纹浏览器</strong></p>
+  <p><strong>免注册、纯本地加密的多账号独立浏览器</strong></p>
   <p>原生 C++ 定制 Chromium 内核 · 零厂商云端 · 环境独立 Passkey 与 2FA 密库 · 全景视窗与无扰后台 · 自有 S3 / R2 / NAS · 本地 API 与 MCP</p>
   <p>
     <a href="README.md">English</a> ·
@@ -58,7 +58,7 @@
 → 详细教程：[**本地「账号密库」与 Excel 批量管理教程**](docs/zh-CN/account-vault.md)
 
 ### 4. 本地加密存储、加密快照、全量导出（`.drfull`）与加密胶囊（`.drcap`）（Solo 与 Pro；导入胶囊永久免费）
-日常可使用**普通存储**零输入打开窗口；设置加密主口令后即开启**本地加密存储**（每次关窗自动加密封存变更并清除磁盘明文残留，随时可无损退回普通存储）。支持**定时自动快照与防反悔精准回滚**、一键**全量导出（`.drfull`）**拷入 U 盘整机搬家，以及将任意单个环境独立密码封装为**加密胶囊（`.drcap`）**（默认连带该环境账号密库与 Passkey、默认自动剥离付费代理，免费版接收方也可直接导入且绝不覆盖现有环境）。  
+日常可使用**普通存储**零输入打开窗口；设置加密主口令后即开启**本地加密存储**（每次关窗自动加密封存变更并清除磁盘明文残留，随时可无损退回普通存储）。支持**定时自动快照与安全回滚**、一键**全量导出（`.drfull`）**拷入 U 盘整机搬家，以及将任意单个环境独立密码封装为**加密胶囊（`.drcap`）**（默认连带该环境账号密库与 Passkey、默认自动剥离付费代理，免费版接收方也可直接导入且绝不覆盖现有环境）。  
 → 详细教程：[**本地加密、加密快照、全量导出与加密胶囊教程**](docs/zh-CN/local-encryption-and-offline-backup.md)
 
 ### 5. 自有云盘与 NAS 远端加密保存（Cloudflare R2 / S3 / 群晖 / 威联通）（Pro 专属）
@@ -66,7 +66,7 @@
 → 详细教程：[**自有云盘与 NAS 远端加密保存教程（含 R2 填法）**](docs/zh-CN/self-hosted-cloud-and-nas-sync.md)
 
 ### 6. 主力机 + 随身本「远程双通道」协同（Pro 专属 · 1 主 + 1 副）
-出差用笔记本远程调取家里 **Pro** 正式授权主力机环境，全程 `0 字节` 经过 DarkReef 服务器：既可使用**软件内置一键网页登录 Tailscale 实时直连**（免下载外部客户端、不安装虚拟网卡），也可走**自有云盘 / NAS 通道**（家里主力机关机同样可用）；随身本支持「保留到本地」与「用完自动清空（无痕出行归零粉碎）」双模式及随时踢线吊销。  
+出差用笔记本远程调取家里 **Pro** 正式授权主力机环境，全程 `0 字节` 经过 DarkReef 服务器：既可使用**软件内置一键网页登录 Tailscale 实时直连**（免下载外部客户端、不安装虚拟网卡），也可走**自有云盘 / NAS 通道**（家里主力机关机同样可用）；随身本支持「保留到本地」与「用完自动清空（退出自动清空本机数据）」双模式及随时踢线吊销。  
 → 详细教程：[**主力机 + 随身本「远程双通道」协同教程**](docs/zh-CN/dual-channel-remote-access.md)
 
 ### 7. 多窗口跨屏同步与本机浏览器迁移（同步属 Solo 与 Pro；迁移全档免费）
@@ -74,7 +74,7 @@
 → 详细教程：[**多窗口跨屏同步与本机浏览器迁移教程**](docs/zh-CN/multi-window-sync-and-migration.md)
 
 ### 8. 全景视窗、无扰后台与 BYOK AI 智能回复（Pro 专属）
-一屏网格实时巡检全部运行中窗口（**全景视窗**），一键将窗口转入**无扰后台**释放桌面与任务栏干扰，随时一键接管或紧急全停。内置 **AI 智能回复**（**个人设置 → AI 服务**）**默认关闭且 `0` 联网**，仅在你填入自有 OpenAI 兼容 API Key（BYOK）或本机 Ollama 模型地址并主动开启后直连目标端点；绝不走环境代理防 IP 关联，密码框及助记词/私钥区域自动阻断读取，账号密库字段绝不外发。  
+一屏网格实时巡检全部运行中窗口（**全景视窗**），一键将窗口转入**无扰后台**释放桌面与任务栏干扰，随时一键接管或紧急全停。内置 **AI 智能回复**（**个人设置 → AI 服务**）**默认关闭且 `0` 联网**，仅在你填入自有 OpenAI 兼容 API Key（BYOK）或本机 Ollama 模型地址并主动开启后直连目标端点；绝不走环境代理防 IP 关联，密码框及敏感凭证或恢复密钥字段自动阻断读取，账号密库字段绝不外发。  
 → 详细教程：[**全景视窗、无扰后台与 BYOK AI 智能回复教程**](docs/zh-CN/live-matrix-and-ai-reply.md)
 
 ### 9. 不限速本地 REST API 与 7 大 AI 客户端 MCP 一键接入（Pro 专属）
@@ -93,7 +93,7 @@
 | [**本地「账号密库」与 Excel 批量**](docs/zh-CN/account-vault.md) | 环境 1:1 密库、自定义拖拽列、原生 `.xlsx` 模板导入导出与 `.drmeta` 加密包 |
 | [**本地加密、快照、全量导出与胶囊**](docs/zh-CN/local-encryption-and-offline-backup.md) | 关窗加密清残留、定时快照与精准回滚、`.drfull` 全量导出、`.drcap` 单环境加密胶囊、`.drmeta` / `.drset` |
 | [**自有云盘与 NAS 远端加密保存**](docs/zh-CN/self-hosted-cloud-and-nas-sync.md) | Cloudflare R2（通用 S3 兼容存储）/ S3 / MinIO 与群晖 / 威联通 WebDAV 对照配置与冲突保护 |
-| [**主力机 + 随身本「远程双通道」**](docs/zh-CN/dual-channel-remote-access.md) | 内置免网卡 Tailscale 直连 + 自有云盘双通道、随身码配对吊销、无痕出行自动清空 |
+| [**主力机 + 随身本「远程双通道」**](docs/zh-CN/dual-channel-remote-access.md) | 内置免网卡 Tailscale 直连 + 自有云盘双通道、随身码配对吊销、退出自动清空本机数据 |
 | [**多窗口跨屏同步与环境迁移**](docs/zh-CN/multi-window-sync-and-migration.md) | 混合 DPI 多显示器窗口同步器与本机主流浏览器只读一键迁移 |
 | [**全景视窗、无扰后台与 AI 智能回复**](docs/zh-CN/live-matrix-and-ai-reply.md) | 实时多窗缩略巡检、后台无扰运行、默认关闭的 BYOK / 本地模型 AI 智能回复 |
 | [**本地 REST API 与 MCP 接入**](docs/zh-CN/local-api-and-mcp.md) | 回环接口、7 大 AI 客户端一键接入 MCP、三档分级密钥与安全护栏 |
@@ -109,7 +109,7 @@ DarkReef Browser 提供 **Free / Solo / Pro** 三档清晰方案，无需注册�
 | **设备席位与环境容量** | 1 台 · 5 个常驻环境 | 纯 1 台主力机（无副机）· `50 / 100 / 200 / 300 / 500`（+5 免费叠加） | 1 台主力机 + 1 台随身副机 · `50 / 100 / 200 / 300 / 500`（+5 免费叠加） |
 | **同时打开窗口数** | 限 3 窗 | 不限 | 不限 |
 | **按需 7 天全功能体验** | 每机 1 次（`Pro` 权益，禁签发长期随身码） | — | — |
-| **原生防关联内核 / 代理防泄露 / 浏览器只读迁移** | ✓ | ✓ | ✓ |
+| **原生独立隔离内核 / 代理防泄露 / 浏览器只读迁移** | ✓ | ✓ | ✓ |
 | **导入他人 `.drcap` 单环境加密胶囊** | ✓（永久免费） | ✓ | ✓ |
 | **跨分辨率 / 混合 DPI 多窗口同步** | — | ✓ | ✓ |
 | **本地主口令关窗加密 / 定时快照 / `.drfull` / 导出 `.drcap`** | — | ✓ | ✓ |
@@ -161,4 +161,5 @@ DarkReef Browser 是提供永久免费档的闭源商业桌面软件。本仓库
 
 - **官方网站：** [https://darkreef.app/zh/](https://darkreef.app/zh/)
 - **问题反馈与建议：** [提交 Issue](https://github.com/darkreef-app/darkreef-browser/issues/new/choose)
+- **法律条款：** [服务条款](https://darkreef.app/zh/terms) · [隐私政策](https://darkreef.app/zh/privacy) · [14 天退款政策](https://darkreef.app/zh/refund)
 - **安全联系：** `security@darkreef.app`

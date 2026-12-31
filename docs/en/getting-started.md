@@ -35,7 +35,7 @@ To assign a dedicated outbound IP to each profile:
 
 ## 4. Plans, 7-Day Trial, Activation & Official Notice Control
 
-- **Permanent Free Plan (`Free`):** 1 PC, 5 profiles, and up to 3 concurrent windows—including the full custom browser engine, proxy kill switch, read-only local migration, and free `.drcap` capsule import.
+- **Permanent Free Plan (`Free`):** 1 PC, 5 profiles, and up to 3 concurrent windows—including the full custom browser engine, proxy disconnect protection, read-only local migration, and free `.drcap` capsule import.
 - **On-Demand 7-Day `Pro` Trial:** Click the top-bar **Start Trial** pill once per machine to evaluate full `Pro` features (excluding issuing long-term companion codes); the timer starts only when clicked.
 - **Paid Plans (`Solo` / `Pro`):** Both offer `50 / 100 / 200 / 300 / 500` profile tiers (+5 free stacked) and unlimited concurrent windows. `Solo` covers 1 main PC (no companion); `Pro` adds 1 companion laptop plus Cloud/NAS sync, Dual-Channel Remote Access, Live Matrix & Silent Mode, BYOK AI Reply, and the unlimited Local REST API & MCP server. See [darkreef.app/pricing](https://darkreef.app/pricing).
 - **Emergency Grace & Permanent Buyout:** The top bar displays a gentle reminder `≤ 3 days` before expiration, and each bound device includes **one 1-click 7-day emergency grace** (strictly inheriting your original paid plan and capacity; reinstalling inherits used status, while a new license starts a new cycle), falling back safely to 5 chosen free profiles with zero data loss. Permanent buyout includes 1 year of shell and engine updates; afterward your installed version keeps working forever (critical security patches remain free), with optional 1-year renewals at 50% of the annual price.

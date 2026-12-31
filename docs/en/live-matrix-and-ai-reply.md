@@ -38,7 +38,7 @@ Built-in **AI Reply** connects strictly to the model endpoint you choose—**nev
    - **Local Model (e.g., Ollama):** An endpoint running locally on your own machine so text never leaves your PC.
 3. **Privacy & Anti-Association Guardrails:**
    - **Never Uses Profile Proxies:** AI requests never route through per-profile outbound proxies (preventing cross-profile correlation) and optionally use your local system proxy instead.
-   - **Automatic Sensitive-Field Blocking:** Page reads are automatically blocked when focus is inside password fields or when seed phrases / private keys are detected.
+   - **Automatic Sensitive-Field Blocking:** Page reads are automatically blocked when focus is inside password fields or when sensitive credential or recovery fields are detected.
    - **Vault Secrets Stay Local:** Account Vault passwords, TOTP 2FA secrets, and Passkeys are never transmitted to AI endpoints.
 
 ---

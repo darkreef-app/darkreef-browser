@@ -15,7 +15,7 @@ Because the assistant lives inside the native browser chrome rather than as a we
 | Capability | How It Works |
 | :--- | :--- |
 | **One-Click Autofill** | Fills the active input or login form using the email, username, password, or custom fields bound to that specific profile in the Account Vault |
-| **Custom Grouped Submenus** | Organizes multi-platform credentials (e.g., primary email, X, Discord, exchange sub-accounts) into clean nested submenus |
+| **Custom Grouped Submenus** | Organizes multi-platform credentials (e.g., primary email, X, Discord, workspace sub-accounts) into clean nested submenus |
 | **Offline 6-Digit 2FA Codes** | Computes TOTP verification codes locally offline and fills or copies the current 6-digit code in one click |
 | **Viewport 2FA QR Scanner** | Captures 2FA setup QR codes directly from the rendered window frame—no phone camera and zero page DOM injection |
 
@@ -23,7 +23,7 @@ Because the assistant lives inside the native browser chrome rather than as a we
 
 ## 2. Enroll & Autofill 2FA QR Codes from the Screen
 
-Whenever a website displays a TOTP 2FA setup QR code (Google, X, GitHub, exchanges, SaaS dashboards):
+Whenever a website displays a TOTP 2FA setup QR code (Google, X, GitHub, and SaaS dashboards):
 
 1. Keep the QR code visible inside the browser window.
 2. Click the **robot icon** in the browser titlebar and select **Scan 2FA QR Code**.

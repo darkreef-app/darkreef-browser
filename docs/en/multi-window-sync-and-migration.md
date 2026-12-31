@@ -23,7 +23,7 @@ Open **Window Sync** in the left sidebar (or use the floating sync bar after lau
 
 ## 2. Read-Only Migration from Local Browsers
 
-If you already maintain profiles in regular Chromium browsers (Chrome, Edge, Brave) or other local antidetect browsers, you can bring them into DarkReef without signing in to every site again:
+If you already maintain profiles in regular Chromium browsers (Chrome, Edge, Brave) or other local multi-account browsers, you can bring them into DarkReef without signing in to every site again:
 
 1. Close the source browser windows first so session databases flush cleanly to disk, then open **Import / Browser Migration** in DarkReef.
 2. DarkReef scans the local source profile directory in **100% read-only mode**, leaving your original browser untouched.

@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/logo.png" alt="DarkReef Browser" width="76" height="76" />
   <h1>DarkReef Browser</h1>
-  <p><strong>Local-First, Encrypted Antidetect &amp; Multi-Account Fingerprint Browser</strong></p>
+  <p><strong>Local-First, Encrypted Multi-Account &amp; Isolated Profile Browser</strong></p>
   <p>Native Custom Chromium Engine · Zero Vendor Cloud · Per-Profile Passkeys &amp; 2FA Vault · Live Matrix &amp; Silent Mode · Self-Hosted S3 / R2 / NAS · Local REST API &amp; MCP</p>
   <p>
     <strong>English</strong> ·
@@ -23,7 +23,7 @@
 
 ## Why Local-First
 
-Conventional antidetect browsers require a central vendor account and upload your profile cookies, saved credentials, and extension data to vendor-operated cloud servers. If a vendor suffers a service outage, cloud breach, or account suspension, every profile you operate goes offline with it.
+Conventional cloud multi-account browsers require a central vendor account and upload your profile cookies, saved credentials, and extension data to vendor-operated cloud servers. If a vendor suffers a service outage, cloud breach, or account suspension, every profile you operate goes offline with it.
 
 **DarkReef Browser keeps all profile state on your own disk:**
 
@@ -31,7 +31,7 @@ Conventional antidetect browsers require a central vendor account and upload you
 - **Zero Behavioral Telemetry & Toggleable Official Notices:** `0 bytes` of analytics, usage logs, device IDs, or background heartbeats are ever sent to DarkReef servers. By default, the client performs at most one read-only check every 24 hours for publicly signed official announcements (sending zero device or identity data); turning off **Official announcements** under **Settings → Local Settings** enforces strict `0-byte` background outbound traffic ([SECURITY.md](SECURITY.md)).
 - **Native C++ Custom Chromium Engine:** Source-level hardware fingerprint synthesis across WebGL/WebGPU, AudioContext, font metrics, Client Hints, WebRTC proxy binding, and IP-matched timezone/locale—with zero JavaScript monkey-patching hooks.
 
-| Dimension | Cloud-Based Antidetect Browsers | DarkReef Browser |
+| Dimension | Cloud-Based Multi-Account Browsers | DarkReef Browser |
 | :--- | :--- | :--- |
 | **Account Sign-Up** | Mandatory email or phone registration | **None** — runs out of the box |
 | **Cookies & Extension Data** | Uploaded to vendor cloud servers | **100% local disk** |
@@ -50,7 +50,7 @@ Every profile window includes a native **Titlebar Assistant (robot icon)** built
 → Guide: [**Built-in Titlebar Assistant & 2FA QR Scanner**](docs/en/built-in-assistant-and-2fa.md)
 
 ### 2. Per-Profile Isolated Passkeys (WebAuthn) *(Free read-only / Full management in Solo & Pro)*
-Major platforms—Google, X, GitHub, Discord, Apple, Amazon, and leading exchanges—now prioritize Passkeys. Instead of invoking host OS Windows Hello (which ties credentials to one motherboard and mixes accounts), DarkReef intercepts website and extension Passkeys at the engine layer and seals each key inside that profile's own vault, with 3 confirmation modes (`Confirm Each Time`, `Prompt Save Only`, `Auto Silent`), multi-window sync confirmation, and encrypted cross-PC portability.  
+Major platforms—Google, X, GitHub, Discord, Apple, Amazon, and mainstream SaaS platforms—now prioritize Passkeys. Instead of invoking host OS Windows Hello (which ties credentials to one motherboard and mixes accounts), DarkReef intercepts website and extension Passkeys at the engine layer and seals each key inside that profile's own vault, with 3 confirmation modes (`Confirm Each Time`, `Prompt Save Only`, `Auto Silent`), multi-window sync confirmation, and encrypted cross-PC portability.  
 → Guide: [**Per-Profile Isolated Passkeys (WebAuthn)**](docs/en/passkeys.md)
 
 ### 3. Local Account Vault & Native Excel (`.xlsx`) Batch Workflow *(Solo & Pro)*
@@ -74,7 +74,7 @@ Synchronize clicks, scrolling, keyboard input, sequential/random text paste, ext
 → Guide: [**Multi-Window Sync & Profile Migration**](docs/en/multi-window-sync-and-migration.md)
 
 ### 8. Live Matrix, Silent Mode & BYOK AI Reply *(Pro)*
-Monitor multiple active browser windows in one real-time grid (**Live Matrix**) and move automated or background tasks into **Silent Mode** to keep your desktop uncluttered—with instant takeover or emergency stop anytime. Built-in **AI Reply** (**Settings → AI Service**) is **disabled by default with `0` network calls** until you configure your own OpenAI-compatible API key (BYOK) or local model endpoint (such as local Ollama); requests never travel through profile proxies or DarkReef servers, and local guardrails block password fields, seed phrases, private keys, and Account Vault secrets from leaving your machine.  
+Monitor multiple active browser windows in one real-time grid (**Live Matrix**) and move automated or background tasks into **Silent Mode** to keep your desktop uncluttered—with instant takeover or emergency stop anytime. Built-in **AI Reply** (**Settings → AI Service**) is **disabled by default with `0` network calls** until you configure your own OpenAI-compatible API key (BYOK) or local model endpoint (such as local Ollama); requests never travel through profile proxies or DarkReef servers, and local guardrails block password fields, sensitive credential or recovery fields, and Account Vault secrets from leaving your machine.  
 → Guide: [**Live Matrix, Silent Mode & BYOK AI Reply**](docs/en/live-matrix-and-ai-reply.md)
 
 ### 9. Unlimited Local REST API & 7-Client MCP One-Click Setup *(Pro)*
@@ -109,7 +109,7 @@ DarkReef Browser offers three clear plans with no account registration required.
 | **Devices & Capacity** | 1 PC · 5 profiles | 1 main PC (no companion) · `50 / 100 / 200 / 300 / 500` *(+5 free stacked)* | 1 main PC + 1 companion laptop · `50 / 100 / 200 / 300 / 500` *(+5 free stacked)* |
 | **Concurrent Windows** | Up to 3 | Unlimited | Unlimited |
 | **On-Demand 7-Day Trial** | 1× per PC (`Pro` features, excluding long-term companion code issuance) | — | — |
-| **Custom Chromium Engine, Proxy Kill Switch & Read-Only Migration** | ✓ | ✓ | ✓ |
+| **Custom Chromium Engine, Proxy Disconnect Protection & Read-Only Migration** | ✓ | ✓ | ✓ |
 | **Import `.drcap` Encrypted Capsules** | ✓ *(free)* | ✓ | ✓ |
 | **Multi-Window Cross-DPI Sync** | — | ✓ | ✓ |
 | **Local Passphrase Encryption, Auto Snapshots, `.drfull` & Export `.drcap`** | — | ✓ | ✓ |
@@ -161,4 +161,5 @@ DarkReef Browser is a closed-source commercial desktop application with a perman
 
 - **Official Website:** [https://darkreef.app](https://darkreef.app)
 - **Bug Reports & Feature Requests:** [Open an Issue](https://github.com/darkreef-app/darkreef-browser/issues/new/choose)
+- **Legal:** [Terms of Service](https://darkreef.app/terms) · [Privacy Policy](https://darkreef.app/privacy) · [14-Day Refund Policy](https://darkreef.app/refund)
 - **Security Contact:** `security@darkreef.app`

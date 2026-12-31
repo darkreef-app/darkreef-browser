@@ -8,7 +8,7 @@ body:
     attributes:
       label: Area / 功能方向
       options:
-        - Browser Engine & Fingerprint Isolation (内核与防关联指纹)
+        - Browser Engine & Fingerprint Isolation (内核与指纹隔离)
         - Titlebar Assistant, Passkeys & Account Vault (小机器人、通行密钥与账号密库)
         - Local Encryption, Backups & Cloud/NAS Sync (本地加密、备份与自有云盘/NAS)
         - Dual-Channel Remote Access (主力机与随身本远程协同)

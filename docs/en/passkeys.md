@@ -4,7 +4,7 @@
 
 > **Plan Availability:** Creating and managing isolated Passkeys is unlocked on **`Solo`**, **`Pro`**, and the 7-day trial. Existing Passkeys (including those imported via `.drcap` capsules on **`Free`**) continue signing in and remain exportable via `.drmeta` without lock-in.
 
-Major platforms—including Google, X (Twitter), GitHub, Discord, Apple, Amazon, PayPal, and leading exchanges—now actively promote **Passkeys (WebAuthn)** over traditional passwords and SMS/TOTP codes, often granting Passkey sign-ins higher trust scores and fewer security friction prompts.
+Major platforms—including Google, X (Twitter), GitHub, Discord, Apple, Amazon, PayPal, and mainstream SaaS platforms—now actively promote **Passkeys (WebAuthn)** over traditional passwords and SMS/TOTP codes, often granting Passkey sign-ins higher trust scores and fewer security friction prompts.
 
 In standard browsers, however, creating a Passkey triggers the host operating system's **Windows Hello / TPM prompt**:
 1. Every browser profile shares the same host OS credential store, creating management chaos and cross-profile correlation risk across multiple accounts.
@@ -28,9 +28,9 @@ DarkReef solves both problems by intercepting WebAuthn at the **browser engine l
 
 ## 2. Create & Sign In with a Passkey
 
-1. Inside any DarkReef profile window, open a site's security settings (e.g., Google, GitHub, X, or an exchange) and click **Create a passkey / Add passkey** (or trigger Passkey creation from a supported browser extension).
+1. Inside any DarkReef profile window, open a site's security settings (e.g., Google, GitHub, X, or a SaaS platform) and click **Create a passkey / Add passkey** (or trigger Passkey creation from a supported browser extension).
 2. Instead of Windows Hello, DarkReef displays a dedicated **Save Passkey** confirmation card showing the **browser profile badge, target website or extension origin, and associated account**.
-3. Optionally type a short note (for example, `Primary login key`, press Enter to save) and click **Save Passkey**. The private key is encrypted directly into that profile's Account Vault.
+3. Optionally type a short note (for example, `Primary login key`, press Enter to save) and click **Save Passkey**. The Passkey credential is encrypted directly into that profile's Account Vault.
 4. On subsequent visits, click **Sign in with a passkey**. DarkReef signs the WebAuthn challenge using only the Passkey bound to that specific profile and domain. Other profiles have zero visibility into it.
 
 ---
@@ -50,7 +50,7 @@ Open **Account Vault** in the left sidebar of the DarkReef main window to switch
 When operating a group of profiles together in [Multi-Window Sync](multi-window-sync-and-migration.md):
 
 - The DarkReef Passkey card detects the active sync group and displays **Linked across synced windows**.
-- Clicking confirm (or cancel) once applies the action across all synced windows simultaneously—while each profile generates or signs with **its own unique cryptographic key pair**, never sharing a single key across accounts.
+- Clicking confirm (or cancel) once applies the action across all synced windows simultaneously—while each profile generates or signs with **its own unique Passkey credential pair**, never sharing a single key across accounts.
 
 ---
 

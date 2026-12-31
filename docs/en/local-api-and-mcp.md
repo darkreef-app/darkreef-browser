@@ -42,7 +42,7 @@ Standard **HTTP MCP** is also available for **n8n** MCP Client nodes and custom 
 To keep AI agents and scripts from accidentally exposing credentials or performing unintended actions:
 
 - **Domain-Bound Credential Autofill:** Credentials from the Account Vault can only be filled on matching domains without returning plaintext secrets to the caller.
-- **Sensitive Field & Popup Redaction:** Password inputs, private-key surfaces, and high-risk confirmation popups are redacted and guarded by confirmation rules.
+- **Sensitive Field & Popup Redaction:** Password inputs, sensitive credential surfaces, and high-risk confirmation popups are redacted and guarded by confirmation rules.
 - **Upload Directory Confinement:** File uploads are confined to approved directories to prevent arbitrary local file reads.
 - **Silent Mode Oversight:** Pair API/MCP launches with [Live Matrix & Silent Mode](live-matrix-and-ai-reply.md) so automated windows run quietly while remaining observable and stoppable in one click.
 

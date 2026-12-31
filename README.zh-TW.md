@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/logo.png" alt="DarkReef Browser" width="76" height="76" />
   <h1>DarkReef Browser</h1>
-  <p><strong>免註冊、純本機加密的防關聯多開指紋瀏覽器</strong></p>
+  <p><strong>免註冊、純本機加密的多帳號獨立瀏覽器</strong></p>
   <p>原生 C++ 客製 Chromium 核心 · 零廠商雲端 · 環境獨立 Passkey 與 2FA 密庫 · 全景視窗與無擾背景 · 自有 S3 / R2 / NAS · 本機 API 與 MCP</p>
   <p>
     <a href="README.md">English</a> ·
@@ -86,7 +86,7 @@ DarkReef Browser 提供 **Free / Solo / Pro** 三檔方案，無需註冊帳號�
 | **裝置席位與環境容量** | 1 台 · 5 個常駐環境 | 純 1 台主力機（無副機）· `50 / 100 / 200 / 300 / 500`（+5 免費疊加） | 1 台主力機 + 1 台隨身副機 · `50 / 100 / 200 / 300 / 500`（+5 免費疊加） |
 | **同時開啟視窗數** | 限 3 窗 | 不限 | 不限 |
 | **按需 7 天全功能體驗** | 每機 1 次（`Pro` 權益，禁簽發長期隨身碼） | — | — |
-| **原生防關聯核心 / 代理防洩漏 / 瀏覽器唯讀遷移** | ✓ | ✓ | ✓ |
+| **原生獨立隔離核心 / 代理防洩漏 / 瀏覽器唯讀遷移** | ✓ | ✓ | ✓ |
 | **匯入他人 `.drcap` 單環境加密膠囊** | ✓（永久免費） | ✓ | ✓ |
 | **跨解析度 / 混合 DPI 多視窗同步** | — | ✓ | ✓ |
 | **本機主密碼加密 / 排程快照 / `.drfull` / 匯出 `.drcap`** | — | ✓ | ✓ |
@@ -138,4 +138,5 @@ DarkReef Browser 為提供永久免費方案的閉源商業桌面軟體。本倉
 
 - **官方網站：** [https://darkreef.app/zh/](https://darkreef.app/zh/)
 - **問題回報與建議：** [建立 Issue](https://github.com/darkreef-app/darkreef-browser/issues/new/choose)
+- **法律條款：** [服務條款](https://darkreef.app/zh/terms) · [隱私政策](https://darkreef.app/zh/privacy) · [14 天退款政策](https://darkreef.app/zh/refund)
 - **安全聯絡：** `security@darkreef.app`

@@ -16,7 +16,7 @@
 | [**本地「账号密库」与 Excel 批量管理**](account-vault.md) | 环境与密库 1:1 绑定、自定义列拖拽编排、原生 `.xlsx` 表格批量导出编辑再导入、`.drmeta` 加密备份 |
 | [**本地加密、快照、全量导出与加密胶囊**](local-encryption-and-offline-backup.md) | 普通存储与加密模式切换、定时加密快照与精准回滚、`.drfull` 全量导出、`.drcap` 单环境独立密码胶囊、`.drmeta` / `.drset` |
 | [**自有云盘与 NAS 远端加密保存**](self-hosted-cloud-and-nas-sync.md) | 零明文加密上云、Cloudflare R2（通用 S3 兼容存储）/ AWS S3 / MinIO 与群晖 / 威联通 WebDAV 对照配置、重装拉回与冲突快照 |
-| [**主力机 + 随身本「远程双通道」协同**](dual-channel-remote-access.md) | **Pro** 专属：内置一键网页登录 Tailscale 实时直连（免客户端、免虚拟网卡）+ 自有云盘双通道、随身码配对与吊销、无痕出行自动清空 |
+| [**主力机 + 随身本「远程双通道」协同**](dual-channel-remote-access.md) | **Pro** 专属：内置一键网页登录 Tailscale 实时直连（免客户端、免虚拟网卡）+ 自有云盘双通道、随身码配对与吊销、退出自动清空本机数据 |
 | [**多窗口跨屏同步与环境迁移**](multi-window-sync-and-migration.md) | 跨不同分辨率与缩放比例显示器的鼠键同步、顺序/随机文本粘贴、从本机主流浏览器一键迁移既有环境 |
 | [**全景视窗、无扰后台与 BYOK AI 智能回复**](live-matrix-and-ai-reply.md) | **Pro** 专属：一屏实时网格巡检、无扰后台静默运行、默认关闭零厂商中转的 BYOK / 本地 Ollama AI 智能回复 |
 | [**本地 REST API 与 MCP 接入**](local-api-and-mcp.md) | **Pro** 专属：仅绑定 `127.0.0.1` 的不限速接口、7 大 AI 客户端 MCP 一键接入、三档密钥与安全护栏 |
