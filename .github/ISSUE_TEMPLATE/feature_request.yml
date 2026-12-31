@@ -12,7 +12,7 @@ body:
         - Titlebar Assistant, Passkeys & Account Vault (小机器人、通行密钥与账号密库)
         - Local Encryption, Backups & Cloud/NAS Sync (本地加密、备份与自有云盘/NAS)
         - Dual-Channel Remote Access (主力机与随身本远程协同)
-        - Multi-Window Sync & Batch Operations (多窗口同步与批量效率)
+        - Live Matrix, Silent Mode, Window Sync & AI Reply (全景视窗、无扰后台、多窗同步与 AI 智能回复)
         - Local REST API & MCP Automation (本地 API 与 MCP 自动化)
         - Cross-Platform Support (跨平台支持需求)
     validations:

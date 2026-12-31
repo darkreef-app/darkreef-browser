@@ -2,6 +2,8 @@
 
 # Multi-Window Cross-DPI Sync & Profile Migration
 
+> **Plan Availability:** Section 1 (**Multi-Window Cross-DPI Sync**) is unlocked on **`Solo`**, **`Pro`**, and the 7-day trial. Section 2 (**Read-Only Browser Migration**) is free across all plans (**`Free`**, **`Solo`**, and **`Pro`**).
+
 When executing repetitive actions across multiple isolated accounts, DarkReef's **Window Sync** engine and **read-only browser migrator** remove manual repetition without sacrificing per-profile isolation.
 
 ---
@@ -34,3 +36,4 @@ If you already maintain profiles in regular Chromium browsers (Chrome, Edge, Bra
 - [Built-in Titlebar Assistant & 2FA QR Scanner](built-in-assistant-and-2fa.md)
 - [Per-Profile Isolated Passkeys (WebAuthn)](passkeys.md)
 - [Local Account Vault & Excel Batch Workflow](account-vault.md)
+- [Live Matrix, Silent Mode & BYOK AI Reply](live-matrix-and-ai-reply.md)

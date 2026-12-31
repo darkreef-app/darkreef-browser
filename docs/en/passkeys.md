@@ -2,6 +2,8 @@
 
 # Per-Profile Isolated Passkeys (WebAuthn)
 
+> **Plan Availability:** Creating and managing isolated Passkeys is unlocked on **`Solo`**, **`Pro`**, and the 7-day trial. Existing Passkeys (including those imported via `.drcap` capsules on **`Free`**) continue signing in and remain exportable via `.drmeta` without lock-in.
+
 Major platforms—including Google, X (Twitter), GitHub, Discord, Apple, Amazon, PayPal, and leading exchanges—now actively promote **Passkeys (WebAuthn)** over traditional passwords and SMS/TOTP codes, often granting Passkey sign-ins higher trust scores and fewer security friction prompts.
 
 In standard browsers, however, creating a Passkey triggers the host operating system's **Windows Hello / TPM prompt**:

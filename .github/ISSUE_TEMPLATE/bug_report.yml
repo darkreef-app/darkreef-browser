@@ -6,8 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        > **Privacy Notice / 隐私提醒:** Never paste activation codes (`DRK-...`), master passphrases, proxy passwords, or recovery phrases into public issues.
-        > 请勿在公开 Issue 中粘贴任何激活码、加密主口令、代理账号密码或恢复口令。
+        > **Privacy Notice / 隐私提醒:** Never paste activation codes, license files, emergency grace tokens, companion codes, master passphrases, proxy passwords, or recovery phrases into public issues.
+        > 请勿在公开 Issue 中粘贴任何激活码、授权文件、紧急宽限码、随身配对码、加密主口令、代理账号密码或恢复口令。
 
   - type: input
     id: version
@@ -43,8 +43,11 @@ body:
         - Self-Hosted Cloud / NAS Sync — S3 / R2 / WebDAV (自有云盘与 NAS 远端保存)
         - Dual-Channel Remote Access — Host & Companion (主力机与随身本远程双通道)
         - Multi-Window Sync (多窗口跨屏同步)
+        - Live Matrix & Silent Mode (全景视窗与无扰后台)
+        - BYOK AI Reply (AI 智能回复)
         - Proxy & Network Routing (代理与网络连接)
         - Local REST API & MCP Automation (本地 API 与 MCP 自动化)
+        - License, Trial & Plan Activation (授权激活与体验宽限)
         - Installer, Updater & Localization (安装升级与多语言界面)
     validations:
       required: true

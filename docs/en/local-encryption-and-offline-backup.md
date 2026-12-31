@@ -2,6 +2,8 @@
 
 # Local Encrypted Storage, Snapshots, Full Export & Encrypted Capsules
 
+> **Plan Availability:** Enabling master-passphrase disk encryption, scheduled snapshots, `.drfull` full export, and **exporting** `.drcap` capsules are unlocked on **`Solo`**, **`Pro`**, and the 7-day trial. **Importing** `.drcap` capsules is permanently free on **`Free`**.
+
 DarkReef provides a layered local protection workflow covering daily seal-on-close disk encryption, scheduled point-in-time snapshots, self-contained library exports (`.drfull`), and single-profile handoff capsules (`.drcap`)—all encrypted locally with zero vendor cloud involvement.
 
 ---

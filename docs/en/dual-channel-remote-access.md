@@ -2,6 +2,8 @@
 
 # Desktop & Travel Laptop Dual-Channel Remote Access
 
+> **Plan Availability:** Dual-Channel Remote Access is exclusive to **`Pro`** (includes 1 Host PC + 1 Companion laptop seat; no second license code is needed on the laptop). **`Solo`** does not include a companion seat, and **`Free`**, the 7-day trial, and the 7-day emergency grace cannot issue long-term companion codes.
+
 When working away from your main desk on a laptop, you shouldn't have to upload sensitive browser profiles to a vendor cloud—or wrestle with router port forwarding and conflicting virtual network adapters.
 
 DarkReef includes a built-in **Remote Access** workspace in the top bar (pairing your licensed Host PC with your travel Companion laptop) with **`0 bytes` routed through DarkReef servers**.
@@ -21,7 +23,7 @@ Open **Remote Access** in the top bar. Under **My Main PC (Host)**, two channels
 
 ## 2. Step 1 — Issue a Companion Pass on Your Main PC
 
-1. Confirm your Host PC has an active paid license and a configured **encryption master passphrase**.
+1. Confirm your Host PC has an active paid **`Pro`** license (not `Solo`, 7-day trial, or 7-day emergency grace) and a configured **encryption master passphrase**.
 2. Click **Remote Access** in the top bar and select **My Main PC**.
 3. Ready at least one channel:
    - For Direct Streaming: click **Web Login to Tailscale** and authorize in your browser (when direct mode is stopped or unused, zero background helper processes run).

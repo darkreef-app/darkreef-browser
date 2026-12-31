@@ -2,6 +2,8 @@
 
 # Built-in Titlebar Assistant & Zero-DOM 2FA QR Scanner
 
+> **Plan Availability:** Creating and editing credentials or 2FA secrets in the Account Vault is unlocked on **`Solo`**, **`Pro`**, and the 7-day trial. If a plan returns to **`Free`**, existing saved credentials and offline 2FA codes remain readable and autofillable.
+
 Switching back and forth between spreadsheets, password managers, and phone authenticator apps across dozens of browser windows wastes time and invites copy-paste mistakes. DarkReef embeds a native **Titlebar Assistant (the robot icon)** directly into the browser frame of every profile window.
 
 Because the assistant lives inside the native browser chrome rather than as a web extension, it injects **zero third-party scripts or floating DOM elements** into target web pages.

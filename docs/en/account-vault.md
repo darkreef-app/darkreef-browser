@@ -2,6 +2,8 @@
 
 # Local Account Vault & Excel Batch Workflow
 
+> **Plan Availability:** Editing vault entries, custom columns, and `.xlsx` batch import/export are unlocked on **`Solo`**, **`Pro`**, and the 7-day trial. On **`Free`**, existing records remain safely accessible in read-only mode (view, copy, 2FA, Passkey sign-in, and `.drmeta` export).
+
 Keeping account passwords and 2FA seeds in plaintext spreadsheets makes daily logins tedious and exposes everything if a file is misplaced. DarkReef includes a local **Account Vault** aligned **1:1 with your browser profiles**, encrypting sensitive fields on disk and masking them on screen by default.
 
 ---

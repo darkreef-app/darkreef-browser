@@ -2,16 +2,17 @@
 
 DarkReef Browser is a local-first desktop application. Browser profiles, cookies, extension storage, TOTP secrets, Passkeys, and proxy credentials reside on local disk and are never uploaded to DarkReef servers.
 
-> **Important:** Never include activation codes, master passphrases, proxy credentials, encrypted backup files, or recovery phrases in public GitHub Issues.
+> **Important:** Never include activation codes, offline license files, emergency grace tokens, companion codes, master passphrases, proxy credentials, encrypted backup files, or recovery phrases in public GitHub Issues.
 
 ---
 
 ## 1. Architecture & Network Boundaries
 
 - **Zero Official Cloud Storage:** DarkReef runs without user accounts and operates no central profile database. Optional off-site sync encrypts data locally with your master passphrase before connecting directly from your machine to **your own** S3-compatible bucket (such as Cloudflare R2, AWS S3, or MinIO) or WebDAV / NAS endpoint (such as Synology or QNAP).
-- **Zero Daily Background Telemetry:** During normal daily operation, DarkReef transmits `0 bytes` of analytics, usage logs, or heartbeats to DarkReef servers. Outbound connections to `api.darkreef.app` or `dl.darkreef.app` occur strictly on explicit user actions (license activation or unbinding, engine download, or manual update checks).
-- **Direct Cross-Device Connectivity (Optional):** Cross-device direct streaming uses an on-demand user-space Tailscale component compiled with telemetry disabled, installing no virtual network adapter and altering no OS routing or DNS rules. Encrypted payloads travel between devices under your own Tailscale account, with `0 bytes` routed through DarkReef servers.
-- **Local Automation Isolation:** The local REST API and MCP interface bind exclusively to `127.0.0.1` under 3-tier scoped tokens (`ReadOnly`, `Operator`, `Admin`), enforcing domain-bound credential autofill, upload directory confinement, and sensitive popup redaction.
+- **Zero Behavioral Telemetry & Toggleable Official Notices:** DarkReef transmits `0 bytes` of behavioral telemetry, usage analytics, device identifiers, or background heartbeats. By default, the client performs at most one read-only request every 24 hours to fetch publicly signed official announcements (sending zero device, license, or identity data). Turning off **Official announcements** under **Settings → Local Settings** enforces strict `0-byte` background network traffic—outbound connections to `api.darkreef.app` or `dl.darkreef.app` then occur exclusively when you explicitly trigger license activation or unbinding, engine download, or a manual update check.
+- **BYOK & Local AI Reply Isolation (Off by Default):** Built-in AI Reply (**Settings → AI Service**) is **disabled by default and makes `0` network calls** until you explicitly supply your own OpenAI-compatible API key (BYOK) or a local model endpoint (such as local Ollama) and turn it on. When enabled and triggered, requests connect directly to your configured model endpoint—never routing through per-profile outbound proxies (preventing cross-profile IP correlation) and never passing through DarkReef servers. Local guardrails automatically block page reads when focus is inside password fields or when seed phrases / private keys are detected, and Account Vault secrets are never sent to AI endpoints.
+- **Direct Cross-Device Connectivity (Optional):** Cross-device direct streaming uses an on-demand user-space Tailscale component compiled with telemetry disabled, installing no virtual network adapter and altering no OS routing or DNS rules. Encrypted payloads travel directly between devices under your own Tailscale account, with `0 bytes` routed through DarkReef servers.
+- **Local Automation Isolation:** The local REST API and MCP server bind exclusively to loopback (`127.0.0.1`) under 3-tier scoped tokens (`ReadOnly`, `Operator`, `Admin`) with real-time per-tool permission toggles and local audit logging—enforcing domain-bound credential autofill, upload directory confinement, sensitive field/popup redaction, and confirmation guardrails on high-risk actions.
 
 ---
 

@@ -2,6 +2,8 @@
 
 # Self-Hosted Cloud & NAS Encrypted Sync (Cloudflare R2, S3, Synology, WebDAV)
 
+> **Plan Availability:** Self-hosted Cloud / NAS encrypted sync is exclusive to **`Pro`** (available during the one-time 7-day `Pro` trial; not included in `Solo`). After expiry, local data stays intact and existing remote backups remain recoverable without lock-in.
+
 DarkReef never hosts user profile data on vendor servers. For off-site disaster recovery or cross-machine sync, DarkReef connects directly from your desktop to **your own Cloudflare R2 / S3 object storage bucket or private WebDAV / NAS server**.
 
 ---
