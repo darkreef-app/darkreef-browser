@@ -2,6 +2,20 @@
 
 All notable public releases of DarkReef Browser are documented in this file.
 
+## [1.0.6] — 2027-01-02
+
+### Highlights
+- **Fixed Save to Vault Window Closure:** Clicking **Save to Vault** on newly registered websites now keeps the browser window open and saves credentials reliably. Apply the accompanying Chromium 157 browser engine update via **Check Updates**.
+- **Cleaner Per-Profile Robot Menu:** Each browser window's titlebar robot menu now shows only the accounts and groups saved for that profile, updates live when edited or cleared in Account Vault, and combines available fields across synced windows in multi-window sync mode.
+
+### Official Release Checksums (SHA-256)
+
+| Artifact | Size | SHA-256 |
+| :--- | :--- | :--- |
+| `DarkReef-Setup-1.0.6.exe` | `54.93 MB` (`57,593,344` B) | `40AA1B583981D7456DFC212B0913CFA0F738B79ACF75E87B321F9BD31ABDE01E` |
+| `DarkReef-1.0.6-win-x64.exe` | `54.93 MB` (`57,593,344` B) | `40AA1B583981D7456DFC212B0913CFA0F738B79ACF75E87B321F9BD31ABDE01E` |
+| `dr_157-157.0.8103.81.drkpkg` *(auto-downloaded by client or [offline mirror](https://dl.darkreef.app/kernels.html))* | `202.13 MB` (`211,943,809` B) | `8E5712B27A44E14F24B8F2CE1B8CC97B4FD1D7597A0B0CD6E3E190F86D1DE18C` |
+
 ## [1.0.5] — 2027-01-01
 
 ### Highlights
