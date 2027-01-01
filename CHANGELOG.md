@@ -2,6 +2,21 @@
 
 All notable public releases of DarkReef Browser are documented in this file.
 
+## [1.0.5] — 2027-01-01
+
+### Highlights
+- **Cleaner Default Screen Resolutions:** Retired uncommon `1600×900` and `1366×768` options from automatic preset pools and aligned desktop and laptop resolution lists across Windows display scaling levels. Custom manual dimensions remain fully supported.
+- **Consistent Setup on Create & Import:** Creating a single profile (including right after launch) and importing profiles from other browsers now match your computer's display scaling and graphics profile automatically.
+- **Better Cross-DPI Sync Launches:** Preset Windows profiles synced between computers with different display scaling now adapt cleanly to a fitting resolution for the current screen on launch, staying consistent on every reopen. Custom and explicitly pinned settings remain untouched.
+
+### Official Release Checksums (SHA-256)
+
+| Artifact | Size | SHA-256 |
+| :--- | :--- | :--- |
+| `DarkReef-Setup-1.0.5.exe` | `54.92 MB` (`57,582,592` B) | `14B7E68122B13F8BA3B5ADC2310848328D53EFC2D8983A67C3E357EE687F80A9` |
+| `DarkReef-1.0.5-win-x64.exe` | `54.92 MB` (`57,582,592` B) | `14B7E68122B13F8BA3B5ADC2310848328D53EFC2D8983A67C3E357EE687F80A9` |
+| `dr_157-157.0.8103.81.drkpkg` *(auto-downloaded by client or [offline mirror](https://dl.darkreef.app/kernels.html))* | `202.13 MB` (`211,945,804` B) | `F86B0467AAEF14395FB244D43FED5E86D25AC60C38EBAB920B92A9AC4C992570` |
+
 ## [1.0.4] — 2026-12-31
 
 ### Highlights
