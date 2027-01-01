@@ -12,6 +12,7 @@
     <a href="https://darkreef.app/zh/">官方网站</a> ·
     <a href="https://darkreef.app/zh/pricing">方案与定价</a> ·
     <a href="https://darkreef.app/zh/docs/">在线文档</a> ·
+    <a href="https://darkreef.app/zh/docs/api-mcp">MCP 接入</a> ·
     <a href="https://github.com/darkreef-app/darkreef-browser/releases">版本下载</a> ·
     <a href="docs/zh-CN/README.md">本地教程</a> ·
     <a href="SECURITY.md">安全说明</a> ·
@@ -33,13 +34,45 @@
 
 | 对比维度 | 传统云端指纹浏览器 | DarkReef Browser |
 | :--- | :--- | :--- |
-| **账号门槛** | 强制注册登录手机号 / 邮箱 | **免注册**，安装即用 |
+| **账号门槛** | 强制注册登录手机号 / 邮箱 | **免注册**，安装即用（永久免费 5 环境） |
 | **Cookie 与扩展存储位置** | 自动上传保存至厂商云服务器 | **100% 本机硬盘** |
 | **厂商服务器故障影响** | 无法登录、开窗同步卡死 | **零影响**，本机随时正常开窗 |
 | **Passkey 通行密钥支持** | 落回系统 Windows Hello（绑死主板且多号易混） | **按环境独立加密接管，支持备份与跨电脑迁移** |
 | **快照回滚与单号移交** | 依赖厂商云端分享或手动拷目录 | **定时加密快照、`.drfull` 全量导出与 `.drcap` 单环境独立密码胶囊** |
 | **跨电脑同步方案** | 走厂商中心化云端中转 | **直传你自己的 Cloudflare R2 / S3 / WebDAV / NAS** 或内置点对点直连 |
 | **后台上报流量** | 持续心跳与使用遥测 | **`0 字节`**（可关闭默认 24h 单向签名公告实现严格零外联） |
+
+---
+
+## Claude Code / Claude Desktop / Cursor 浏览器自动化 MCP
+
+与每次启动空白窗口、重启即掉登录态的普通无头 Playwright / Puppeteer MCP 不同，DarkReef 内置仅监听本机回环（`127.0.0.1`）的 **原生 MCP 服务**，让 AI 客户端直接安全操控你**已经登录好的多账号独立窗口**，每个环境自带独立代理、完整 MV3 扩展与独立 Passkey。
+
+| 对比维度 | 无头 Playwright / Puppeteer MCP | DarkReef Browser MCP |
+| :--- | :--- | :--- |
+| **登录态与 Cookie** | 每次启动空白临时窗口，频繁掉线重登 | **直接操控本机加密持久化的已登录环境** |
+| **多账号与代理隔离** | 共用本机网络与单一浏览器目录 | **每个环境独立目录、独立 MV3 扩展与独立代理** |
+| **Passkey 与 2FA** | 需人工重登或受限宿主 Windows Hello | **环境独立 Passkey** 与域名绑定 2FA 自动填号 |
+| **可视化接管与安全护栏** | 后台黑盒运行，缺乏分级权限边界 | **全景视窗随时接管**、无扰后台、三档密钥（只读 / 操作员 / 管理员）与密库防外发 |
+
+**STDIO 快速配置示例** *(客户端内 **API & MCP → MCP 接入** 支持一键无损写入 Claude Code、Claude Desktop、Cursor、Antigravity、Codex CLI、DeepSeek、Hermes Agent，亦提供 HTTP MCP 对接 n8n)*：
+
+```json
+{
+  "mcpServers": {
+    "darkreef": {
+      "command": "DarkReef.exe",
+      "args": ["--mcp-stdio"],
+      "env": {
+        "DARKREEF_PORT": "51031",
+        "DARKREEF_API_KEY": "<YOUR_OPERATOR_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+→ 完整接口与 MCP 指南：[**Claude / Cursor 浏览器自动化 MCP 与本地 API**](https://darkreef.app/zh/docs/api-mcp) · [**本地教程**](docs/zh-CN/local-api-and-mcp.md)
 
 ---
 

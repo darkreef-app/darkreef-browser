@@ -1,8 +1,8 @@
 <div align="center">
   <img src="assets/logo.png" alt="DarkReef Browser" width="76" height="76" />
   <h1>DarkReef Browser</h1>
-  <p><strong>Local-First, Encrypted Multi-Account &amp; Isolated Profile Browser</strong></p>
-  <p>Native Custom Chromium Engine · Zero Vendor Cloud · Per-Profile Passkeys &amp; 2FA Vault · Live Matrix &amp; Silent Mode · Self-Hosted S3 / R2 / NAS · Local REST API &amp; MCP</p>
+  <p><strong>Local-First Multi-Account Browser (5 Free Profiles) &amp; Browser Automation MCP for Claude &amp; Cursor</strong></p>
+  <p>Windows 10/11 (x64) · Zero Sign-Up &amp; Zero Vendor Cloud · Per-Profile Passkeys &amp; 2FA Vault · Live Matrix &amp; Silent Mode · Self-Hosted R2 / S3 / NAS · Loopback MCP for Claude Code, Claude Desktop &amp; Cursor</p>
   <p>
     <strong>English</strong> ·
     <a href="README.zh-CN.md">简体中文</a> ·
@@ -12,6 +12,7 @@
     <a href="https://darkreef.app">Website</a> ·
     <a href="https://darkreef.app/pricing">Pricing</a> ·
     <a href="https://darkreef.app/docs/">Online Docs</a> ·
+    <a href="https://darkreef.app/docs/api-mcp">MCP Setup</a> ·
     <a href="https://github.com/darkreef-app/darkreef-browser/releases">Releases</a> ·
     <a href="docs/en/README.md">User Guides</a> ·
     <a href="SECURITY.md">Security</a> ·
@@ -21,25 +22,57 @@
 
 ---
 
-## Why Local-First
+## Why Local-First (vs. Cloud Multi-Account Browsers)
 
 Conventional cloud multi-account browsers require a central vendor account and upload your profile cookies, saved credentials, and extension data to vendor-operated cloud servers. If a vendor suffers a service outage, cloud breach, or account suspension, every profile you operate goes offline with it.
 
-**DarkReef Browser keeps all profile state on your own disk:**
+**DarkReef Browser keeps all profile state on your own disk — starting free with 5 isolated profiles and zero registration:**
 
 - **No Registration, Zero Vendor Cloud:** Launch immediately after installation. Browser profiles, cookies, extensions, TOTP secrets, and Passkeys stay on your machine—never on DarkReef servers.
 - **Zero Behavioral Telemetry & Toggleable Official Notices:** `0 bytes` of analytics, usage logs, device IDs, or background heartbeats are ever sent to DarkReef servers. By default, the client performs at most one read-only check every 24 hours for publicly signed official announcements (sending zero device or identity data); turning off **Official announcements** under **Settings → Local Settings** enforces strict `0-byte` background outbound traffic ([SECURITY.md](SECURITY.md)).
-- **Native C++ Custom Chromium Engine:** Source-level hardware fingerprint synthesis across WebGL/WebGPU, AudioContext, font metrics, Client Hints, WebRTC proxy binding, and IP-matched timezone/locale—with zero JavaScript monkey-patching hooks.
+- **Native C++ Custom Chromium Engine:** Source-level per-profile environment isolation across WebGL/WebGPU, AudioContext, font metrics, Client Hints, proxy-bound WebRTC, proxy disconnect protection, and IP-matched timezone/locale—with zero JavaScript monkey-patching hooks.
 
 | Dimension | Cloud-Based Multi-Account Browsers | DarkReef Browser |
 | :--- | :--- | :--- |
-| **Account Sign-Up** | Mandatory email or phone registration | **None** — runs out of the box |
-| **Cookies & Extension Data** | Uploaded to vendor cloud servers | **100% local disk** |
+| **Account Sign-Up** | Mandatory email or phone registration | **None** — runs out of the box (5 free profiles) |
+| **Cookies & Extension Data** | Uploaded to vendor cloud servers | **100% local disk** (optional AES-256-GCM encryption) |
 | **Vendor Outage Impact** | Profiles fail to open or save | **Unaffected** — opens locally anytime |
 | **Passkey (WebAuthn) Support** | Falls back to host OS Windows Hello (non-portable) | **Isolated per profile & portable across PCs** |
 | **Profile Backup & Handoff** | Vendor cloud export or manual folder copy | **Scheduled encrypted snapshots, `.drfull` full export & `.drcap` capsules** |
 | **Cross-Device Sync** | Vendor cloud relay | **Your own S3 / Cloudflare R2 / WebDAV / NAS** or built-in P2P Tailscale |
 | **Background Telemetry** | Continuous session & usage heartbeats | **`0 bytes`** (optional 24h signed notice check can be turned off for strict `0 bytes`) |
+
+---
+
+## Browser Automation MCP for Claude Code, Claude Desktop & Cursor
+
+Unlike headless Playwright or Puppeteer MCP servers that launch blank temporary browsers on every run, DarkReef exposes a **loopback-only (`127.0.0.1`) MCP server** so AI agents can operate your **persistent, already-logged-in isolated Windows profiles**—each with its own proxy, saved MV3 extensions, and isolated Passkeys.
+
+| Dimension | Headless Playwright / Puppeteer MCP | DarkReef Browser MCP |
+| :--- | :--- | :--- |
+| **Login Sessions & Cookies** | Blank ephemeral browser per run; frequent re-logins | **Persistent logged-in profiles** encrypted on local disk |
+| **Multi-Account & Proxy Isolation** | Shared host IP and single browser context | **Isolated directory, MV3 extensions & separate proxy per profile** |
+| **Passkeys & 2FA** | Manual login or host Windows Hello prompts | **Per-profile Passkeys** & domain-bound 2FA autofill |
+| **Oversight & Safety Guardrails** | Headless background process; unrestricted actions | **Live Matrix visual takeover**, Silent Mode, 3-tier keys (`ReadOnly` / `Operator` / `Admin`) & blocked vault secrets |
+
+**Quick STDIO MCP Config** *(auto-written in one click inside **API & MCP → MCP Setup** for Claude Code, Claude Desktop, Cursor, Antigravity, Codex CLI, DeepSeek, and Hermes Agent; HTTP MCP also supported for n8n)*:
+
+```json
+{
+  "mcpServers": {
+    "darkreef": {
+      "command": "DarkReef.exe",
+      "args": ["--mcp-stdio"],
+      "env": {
+        "DARKREEF_PORT": "51031",
+        "DARKREEF_API_KEY": "<YOUR_OPERATOR_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+→ Full MCP & Local REST API Guide: [**Browser Automation MCP & Local API**](https://darkreef.app/docs/api-mcp) · [**Local Guide**](docs/en/local-api-and-mcp.md)
 
 ---
 
