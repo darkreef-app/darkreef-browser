@@ -2,6 +2,22 @@
 
 All notable public releases of DarkReef Browser are documented in this file.
 
+## [1.0.7] — 2027-01-02
+
+### Highlights
+- **Concurrent Multi-Window AI Page Actions:** External AI clients can now run page actions across multiple browser profiles in parallel with per-profile parameters, optional background launch and safe shutdown, faster cancellation, and stricter safety checks.
+- **More Reliable Clicking & Button Detection:** Fixed off-target clicks when buttons sit near viewport edges (including blind autofill and drag actions), and improved detection of custom web component buttons and floating action bars.
+- **Seamless AI Session Resume Across Restarts:** Active external AI sessions now resume cleanly after restarting DarkReef with automatic reconnect fallback, while keeping zero-trace mode diskless and clearing sessions on wipe.
+- **On-Demand Profile Memory Guidance:** Updated AI guidelines and skill packs so external assistants check and save lasting account or site notes only when needed, without storing credentials.
+
+### Official Release Checksums (SHA-256)
+
+| Artifact | Size | SHA-256 |
+| :--- | :--- | :--- |
+| `DarkReef-Setup-1.0.7.exe` | `55.02 MB` (`57,696,768` B) | `E2EE2FD69154ADF19632D344B88B6EC39C1C5BC025124190B27D5CBEF23634F3` |
+| `DarkReef-1.0.7-win-x64.exe` | `55.02 MB` (`57,696,768` B) | `E2EE2FD69154ADF19632D344B88B6EC39C1C5BC025124190B27D5CBEF23634F3` |
+| `dr_157-157.0.8103.81.drkpkg` *(unchanged from v1.0.6; [offline mirror](https://dl.darkreef.app/kernels.html))* | `202.13 MB` (`211,943,809` B) | `8E5712B27A44E14F24B8F2CE1B8CC97B4FD1D7597A0B0CD6E3E190F86D1DE18C` |
+
 ## [1.0.6] — 2027-01-02
 
 ### Highlights
